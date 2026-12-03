@@ -1,0 +1,329 @@
+/* Color Palette & Base Setup */
+:root {
+  --bg-cream: #faf7f2;
+  --bg-white: #ffffff;
+  --coffee-dark: #2c1e16;
+  --coffee-accent: #9c5a2b;
+  --coffee-hover: #7d461f;
+  --text-main: #332924;
+  --text-light: #6b5e57;
+  --border-soft: #e6dfd5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Header & Navigation (Mobile First) */
+.navbar {
+  background-color: var(--bg-white);
+  border-bottom: 1px solid var(--border-soft);
+  padding: 1rem 0;
+}
+
+.nav-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--coffee-dark);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--coffee-accent);
+}
+
+/* Hero Section */
+.hero {
+  padding: 2.5rem 0 3.5rem;
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.tag {
+  display: inline-block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--coffee-accent);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.hero-copy h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  line-height: 1.25;
+  color: var(--coffee-dark);
+  margin-bottom: 1rem;
+}
+
+.hero-copy p {
+  color: var(--text-light);
+  margin-bottom: 1.5rem;
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--coffee-accent);
+  color: var(--bg-white);
+  padding: 0.8rem 1.5rem;
+  border-radius: 5px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.btn:hover {
+  background-color: var(--coffee-hover);
+}
+
+.hero-img-box img {
+  border-radius: 10px;
+  width: 100%;
+}
+
+/* General Section Styling */
+.section {
+  padding: 3.5rem 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-header h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.75rem;
+  color: var(--coffee-dark);
+  margin-bottom: 0.35rem;
+}
+
+.section-header p {
+  color: var(--text-light);
+}
+
+/* Coffee Beans Grid (1 Column on Mobile) */
+.beans-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.bean-card {
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-soft);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.bean-card img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1.25rem;
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.card-top h3 {
+  font-size: 1.15rem;
+  color: var(--coffee-dark);
+}
+
+.price {
+  font-weight: 700;
+  color: var(--coffee-accent);
+}
+
+.card-body p {
+  font-size: 0.92rem;
+  color: var(--text-light);
+}
+
+/* Cafe Menu Section */
+.menu-section {
+  background-color: var(--bg-white);
+  border-top: 1px solid var(--border-soft);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+.menu-group h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.3rem;
+  color: var(--coffee-dark);
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--border-soft);
+  margin-bottom: 1rem;
+}
+
+.menu-list {
+  list-style: none;
+}
+
+.menu-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px dashed var(--border-soft);
+}
+
+.menu-list strong {
+  display: block;
+  color: var(--coffee-dark);
+  font-size: 1rem;
+}
+
+.menu-list span {
+  font-size: 0.88rem;
+  color: var(--text-light);
+}
+
+.item-price {
+  font-weight: 700;
+  color: var(--coffee-dark) !important;
+  white-space: nowrap;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--coffee-dark);
+  color: #e6dfd5;
+  padding: 2.5rem 0;
+  font-size: 0.92rem;
+}
+
+.footer-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+.footer h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--bg-white);
+  margin-bottom: 0.4rem;
+}
+
+.copyright {
+  margin-top: 0.5rem;
+  font-size: 0.82rem;
+  color: #a89b91;
+}
+
+/* ======================================
+   TABLET BREAKPOINT (min-width: 768px)
+   ====================================== */
+@media (min-width: 768px) {
+  .nav-content {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .hero-copy h1 {
+    font-size: 2.4rem;
+  }
+
+  .beans-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 3rem;
+  }
+
+  .footer-layout {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+    align-items: center;
+  }
+
+  .footer-note {
+    text-align: right;
+  }
+}
+
+/* ======================================
+   DESKTOP BREAKPOINT (min-width: 1024px)
+   ====================================== */
+@media (min-width: 1024px) {
+  .hero {
+    padding: 4rem 0;
+  }
+
+  .hero-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+
+  .hero-copy h1 {
+    font-size: 2.85rem;
+  }
+
+  .beans-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
